@@ -8,7 +8,7 @@
   * 17:30 - Substituir por número do grupo
   * 18:30 - Substituir por número do grupo
   * 19:30 - Substituir por número do grupo
-  * 20:30 - Substituir por número do grupo
+  * 20:30 - G13
 
 ## Quarta-feira, 29-Julho
   * 17:30 - Substituir por número do grupo
