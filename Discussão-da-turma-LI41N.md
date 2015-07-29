@@ -8,7 +8,7 @@
   * 20:30 - G13
 
 ## Quinta-feira, 30-Julho
-  * 17:30 - Substituir por número do grupo
+  * 17:30 - G11
   * 18:30 - Substituir por número do grupo
   * 19:30 - G15
   * 21:30 - Substituir por número do grupo
