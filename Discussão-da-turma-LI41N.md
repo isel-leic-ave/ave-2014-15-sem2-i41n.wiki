@@ -5,12 +5,11 @@
   * 20:30 - G4
 
 ## Terça-feira, 28-Julho
-  * 17:30 - Substituir por número do grupo
-  * 18:30 - Substituir por número do grupo
-  * 19:30 - Substituir por número do grupo
   * 20:30 - G13
 
-## Quarta-feira, 29-Julho
+## Quinta-feira, 30-Julho
+  * 17:30 - Substituir por número do grupo
   * 18:30 - Substituir por número do grupo
-  * 19:30 - Substituir por número do grupo
-  * 20:30 - G15
+  * 19:30 - G15
+  * 21:30 - Substituir por número do grupo
+  * 22:30 - Substituir por número do grupo
