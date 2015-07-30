@@ -11,5 +11,5 @@
   * 17:30 - G11
   * 18:30 - G6
   * 19:30 - G15
-  * 21:30 - Substituir por número do grupo
+  * 21:30 - G2
   * 22:30 - Substituir por número do grupo
